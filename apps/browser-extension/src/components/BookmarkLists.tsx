@@ -2,6 +2,7 @@ import { useQuery } from "@tanstack/react-query";
 import { X } from "lucide-react";
 
 import type { ZBookmarkList } from "@karakeep/shared/types/lists";
+import { ListIcon } from "@karakeep/shared-react/components/ListIcon";
 import {
   useBookmarkLists,
   useRemoveBookmarkFromList,
@@ -30,7 +31,7 @@ export function ListPathLabel({ path }: { path: ZBookmarkList[] }) {
       className="flex min-w-0 flex-1 items-center gap-2"
       title={path.map((l) => l.name).join(" / ")}
     >
-      <span className="shrink-0 text-base leading-none">{list.icon}</span>
+      <ListIcon emoji={list.icon} />
       <span className="flex min-w-0 flex-col">
         <span className="truncate">{list.name}</span>
         {parent && (
