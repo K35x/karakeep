@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { toast } from "@/components/ui/sonner";
+import { useTranslation } from "@/lib/i18n/client";
 import { cn } from "@/lib/utils";
 import { Check, Copy } from "lucide-react";
 
@@ -12,6 +13,7 @@ export default function CopyBtn({
   className?: string;
   getStringToCopy: () => string;
 }) {
+  const { t } = useTranslation();
   const [copyOk, setCopyOk] = React.useState(false);
   const [disabled, setDisabled] = React.useState(false);
   useEffect(() => {
@@ -34,8 +36,15 @@ export default function CopyBtn({
       onClick={handleClick}
       disabled={disabled}
       title={disabled ? "Copying is only available over https" : undefined}
+      aria-label={copyOk ? t("actions.copied") : t("actions.copy")}
     >
-      {copyOk ? <Check /> : <Copy />}
+      {/* A tap must land on the button: swapping a tapped icon ends the hover
+          that keeps this button visible in code blocks */}
+      {copyOk ? (
+        <Check className="pointer-events-none" />
+      ) : (
+        <Copy className="pointer-events-none" />
+      )}
     </button>
   );
 }
@@ -47,6 +56,7 @@ export function CopyBtnV2({
   className?: string;
   getStringToCopy: () => string;
 }) {
+  const { t } = useTranslation();
   const [copied, setCopied] = useState(false);
 
   const handleCopy = async (url: string) => {
@@ -69,6 +79,7 @@ export function CopyBtnV2({
       variant="outline"
       onClick={() => handleCopy(getStringToCopy())}
       className={cn("shrink-0", className)}
+      aria-label={copied ? t("actions.copied") : t("actions.copy")}
     >
       {copied ? <Check className="h-4 w-4" /> : <Copy className="h-4 w-4" />}
     </Button>
