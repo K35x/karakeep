@@ -16,6 +16,10 @@ The whole point of Karakeep is making it easy to hoard the content. That's why t
 - **iOS app**: [App Store Link](https://apps.apple.com/us/app/karakeep-app/id6479258022).
 - **Android App**: [Play Store link](https://play.google.com/store/apps/details?id=app.hoarder.hoardermobile&pcampaignid=web_share).
 
+On Android, sharing a link from another app saves it without showing the app: a small
+confirmation appears, or says it was already saved. If the server cannot be reached, the normal
+share flow opens instead so the link is not lost.
+
 ## Browser Extensions
 
 <img src="/img/quick-sharing/extension.png" alt="mobile screenshot" width="300"/>

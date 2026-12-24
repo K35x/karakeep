@@ -19,6 +19,8 @@ import { isIOS26 } from "@/lib/ios";
 import { Providers } from "@/lib/providers";
 import { useColorScheme, useInitialAndroidBarSync } from "@/lib/useColorScheme";
 import { cn } from "@/lib/utils";
+import { useSettings } from "@/lib/settings";
+import { syncQuickSaveCredentials } from "@/lib/quickSaveCredentials";
 import { NAV_THEME } from "@/theme";
 import * as Sentry from "@sentry/react-native";
 
@@ -61,6 +63,17 @@ export default Sentry.wrap(function RootLayout() {
       });
     }
   }, [hasShareIntent]);
+
+  useEffect(() => {
+    const sync = () => {
+      const { isLoading, settings } = useSettings.getState().settings;
+      if (!isLoading) {
+        void syncQuickSaveCredentials(settings);
+      }
+    };
+    sync();
+    return useSettings.subscribe(sync);
+  }, []);
 
   return (
     <SafeAreaProvider>
