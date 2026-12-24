@@ -64,11 +64,20 @@ async function main() {
   const input = parseSubprocessInputSchema.parse(
     JSON.parse(Buffer.concat(chunks).toString()),
   );
-  const { htmlPath, readableContentPath, url, jobId, metadataOnly } = input;
+  const {
+    htmlPath,
+    readableContentPath,
+    url,
+    bookmarkUrl,
+    jobId,
+    metadataOnly,
+  } = input;
   const siteAdapters = getSiteAdapters(url);
   const [preprocessed, siteRules] = await Promise.all([
     preprocessHtmlFile(htmlPath),
-    Promise.all(siteAdapters.map((adapter) => adapter.metadata?.() ?? {})),
+    Promise.all(
+      siteAdapters.map((adapter) => adapter.metadata?.(bookmarkUrl) ?? {}),
+    ),
   ]);
   const {
     vault,
@@ -119,7 +128,7 @@ async function main() {
         continue;
       }
       try {
-        providedContent = await adapter.provideContent(url);
+        providedContent = await adapter.provideContent(url, bookmarkUrl);
       } catch (e) {
         logger.warn(
           `[Crawler][${jobId}] The ${adapter.id} site adapter failed to provide content, falling back to extraction: ${e}`,

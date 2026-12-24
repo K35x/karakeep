@@ -30,6 +30,7 @@ const tracer = getTracer("@karakeep/workers");
 export async function runParseSubprocess(
   htmlContent: string,
   url: string,
+  bookmarkUrl: string,
   jobId: string,
   abortSignal: AbortSignal,
   runProxy: RunProxyConfig,
@@ -72,6 +73,7 @@ export async function runParseSubprocess(
             htmlPath,
             readableContentPath,
             url,
+            bookmarkUrl,
             jobId,
             metadataOnly: opts?.metadataOnly,
           }),
@@ -89,6 +91,7 @@ export async function runParseSubprocess(
               process.env.CRAWLER_IP_VALIDATION_DNS_RESOLVER_TIMEOUT_SEC,
             CRAWLER_ALLOWED_INTERNAL_HOSTNAMES:
               process.env.CRAWLER_ALLOWED_INTERNAL_HOSTNAMES,
+            CRAWLER_FXEMBED_API_URL: process.env.CRAWLER_FXEMBED_API_URL,
             CRAWLER_HTTP_PROXY: runProxy.httpProxy,
             CRAWLER_HTTPS_PROXY: runProxy.httpsProxy,
             CRAWLER_NO_PROXY: runProxy.noProxy?.join(","),

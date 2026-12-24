@@ -14,6 +14,8 @@ export const parseSubprocessInputSchema = z.object({
   // stdout.
   readableContentPath: z.string().optional(),
   url: z.string(),
+  // The bookmark's URL, which `url` differs from when the page redirected.
+  bookmarkUrl: z.string(),
   jobId: z.string(),
   // When true, only run metadata extraction and skip the (expensive)
   // readable-content extraction. `readableContent` will be null.

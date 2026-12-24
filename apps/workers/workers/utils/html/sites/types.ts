@@ -22,15 +22,16 @@ export interface SiteAdapter {
   /**
    * Metadata rules for the site, tried ahead of the generic ones. A field with
    * no rules, or whose rules all come up empty, uses the generic rules.
+   * `bookmarkUrl` is the URL before any redirects.
    */
-  metadata?: () => MetadataRules | Promise<MetadataRules>;
+  metadata?: (bookmarkUrl: string) => MetadataRules | Promise<MetadataRules>;
 
   /**
    * Readable content (HTML, sanitized by the caller) that replaces content
    * extraction, e.g. from the site's API. Returns null to fall back to
-   * extraction.
+   * extraction. `bookmarkUrl` is the URL before any redirects.
    */
-  provideContent?(url: string): Promise<string | null>;
+  provideContent?(url: string, bookmarkUrl: string): Promise<string | null>;
 
   /**
    * DOM fixups before content extraction, e.g. removing site-specific hidden
