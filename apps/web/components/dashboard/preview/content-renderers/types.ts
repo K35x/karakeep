@@ -7,6 +7,8 @@ export interface ContentRenderer {
   canRender: (bookmark: ZBookmark) => boolean;
   component: React.ComponentType<{ bookmark: ZBookmark }>;
   priority?: number;
+  /** Opens the reader view instead, when the page's content was saved. */
+  preferSavedCopy?: boolean;
 }
 
 export interface ContentRendererRegistry {

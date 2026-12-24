@@ -119,6 +119,13 @@ export function useLinkSection(bookmark: ZBookmark) {
     } else if (bookmark.content.preferredPreview === "overview") {
       defaultSection = "overview";
     }
+  } else if (
+    availableRenderers[0]?.preferSavedCopy &&
+    bookmark.content.type === BookmarkTypes.LINK &&
+    bookmark.content.readerViewStatus &&
+    bookmark.content.readerViewStatus !== "unavailable"
+  ) {
+    defaultSection = "cached";
   }
   const [section, setSection] = useQueryState("section", {
     defaultValue: defaultSection,

@@ -55,4 +55,6 @@ export const xRenderer: ContentRenderer = {
   canRender: canRenderX,
   component: XRendererComponent,
   priority: 10,
+  // The embed is loaded live, so it breaks when the post or service is gone.
+  preferSavedCopy: true,
 };

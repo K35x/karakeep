@@ -152,6 +152,7 @@ export async function parsePage(
   const parsed = await runParseSubprocess(
     page.htmlContent,
     page.url,
+    ctx.url,
     jobId,
     abortSignal,
     runProxy,
@@ -319,6 +320,7 @@ const getContentTypeAndMetadata = traced(
         const { metadata: parsedMetadata } = await runParseSubprocess(
           htmlContent,
           response.url,
+          url,
           jobId,
           abortSignal,
           runProxy,

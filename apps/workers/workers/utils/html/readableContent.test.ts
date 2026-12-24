@@ -286,6 +286,7 @@ describe("extractReadableContent", () => {
             htmlPath,
             readableContentPath: contentPath,
             url: "https://example.com/singlefile-e2e",
+            bookmarkUrl: "https://example.com/singlefile-e2e",
             jobId: "test-singlefile-e2e",
           }),
           reject: false,
