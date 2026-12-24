@@ -25,7 +25,7 @@ import { ZBookmarkListTreeNode } from "@karakeep/shared/utils/listUtils";
 
 import { CollapsibleBookmarkLists } from "../lists/CollapsibleBookmarkLists";
 import { EditListModal } from "../lists/EditListModal";
-import { ListIcon } from "../lists/ListIcon";
+import { ListIcon } from "@karakeep/shared-react/components/ListIcon";
 import { ListOptions } from "../lists/ListOptions";
 import { InvitationNotificationBadge } from "./InvitationNotificationBadge";
 

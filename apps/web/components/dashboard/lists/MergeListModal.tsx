@@ -31,7 +31,7 @@ import { useMergeLists } from "@karakeep/shared-react/hooks/lists";
 import { ZBookmarkList, zMergeListSchema } from "@karakeep/shared/types/lists";
 
 import { BookmarkListSelector } from "./BookmarkListSelector";
-import { ListIcon } from "./ListIcon";
+import { ListIcon } from "@karakeep/shared-react/components/ListIcon";
 
 export function MergeListModal({
   open: userOpen,

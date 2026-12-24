@@ -32,7 +32,7 @@ import {
 import { useTRPC } from "@karakeep/shared-react/trpc";
 
 import { EditListModal } from "../lists/EditListModal";
-import { ListPathLabel, listPathName } from "../lists/ListIcon";
+import { ListPathLabel, listPathName } from "../lists/ListPathLabel";
 import { useMoveBookmarkWithUndo } from "./useMoveBookmarkWithUndo";
 
 /** Matches on list names only, as an item's value is its id. */

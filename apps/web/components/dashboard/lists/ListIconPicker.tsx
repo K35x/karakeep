@@ -6,10 +6,10 @@ import {
   PopoverTrigger,
 } from "@/components/ui/popover";
 import { useTranslation } from "@/lib/i18n/client";
-import { getListIcon, LIST_ICONS } from "@/lib/listIcons";
+import { getListIcon, LIST_ICONS } from "@karakeep/shared/utils/listIcons";
 import { cn } from "@/lib/utils";
 
-import { ListIcon } from "./ListIcon";
+import { ListIcon } from "@karakeep/shared-react/components/ListIcon";
 
 export function ListIconPicker({
   value,

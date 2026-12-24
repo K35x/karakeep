@@ -12,7 +12,7 @@ import { parseSearchQuery } from "@karakeep/shared/searchQueryParser";
 import { ZBookmarkList } from "@karakeep/shared/types/lists";
 
 import QueryExplainerTooltip from "../search/QueryExplainerTooltip";
-import { ListIcon } from "./ListIcon";
+import { ListIcon } from "@karakeep/shared-react/components/ListIcon";
 import { ListOptions } from "./ListOptions";
 import {
   ListCollaboratorsIcons,

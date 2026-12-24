@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { CARD_META_CLASS } from "@/components/dashboard/bookmarks/icons";
-import { ListIcon } from "@/components/dashboard/lists/ListIcon";
+import { ListIcon } from "@karakeep/shared-react/components/ListIcon";
 import KarakeepLogo from "@/components/KarakeepIcon";
 import { ButtonWithTooltip } from "@/components/ui/button";
 import { useTranslation } from "@/lib/i18n/client";

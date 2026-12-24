@@ -16,7 +16,7 @@ import { Check, Loader2, Mail, X } from "lucide-react";
 
 import { useTRPC } from "@karakeep/shared-react/trpc";
 
-import { ListIcon } from "./ListIcon";
+import { ListIcon } from "@karakeep/shared-react/components/ListIcon";
 
 interface Invitation {
   id: string;

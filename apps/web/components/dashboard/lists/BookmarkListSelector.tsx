@@ -20,7 +20,7 @@ import { Check, ChevronsUpDown, X } from "lucide-react";
 import { useBookmarkLists } from "@karakeep/shared-react/hooks/lists";
 import { ZBookmarkList } from "@karakeep/shared/types/lists";
 
-import { ListPathLabel, listPathName } from "./ListIcon";
+import { ListPathLabel, listPathName } from "./ListPathLabel";
 
 interface DataProps {
   isPending: boolean;

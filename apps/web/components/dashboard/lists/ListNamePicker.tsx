@@ -21,7 +21,7 @@ import { Check, ChevronDown } from "lucide-react";
 
 import { useBookmarkLists } from "@karakeep/shared-react/hooks/lists";
 
-import { ListPathLabel } from "./ListIcon";
+import { ListPathLabel } from "./ListPathLabel";
 
 /**
  * Picks several of your lists by name, the way `list:` matches them. The popover

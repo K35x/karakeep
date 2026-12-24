@@ -35,7 +35,7 @@ import { parseSearchQuery } from "@karakeep/shared/searchQueryParser";
 import type { ZBookmarkSearchScope } from "@karakeep/shared/types/bookmarks";
 
 import { EditListModal } from "../lists/EditListModal";
-import { ListIcon } from "../lists/ListIcon";
+import { ListIcon } from "@karakeep/shared-react/components/ListIcon";
 import QueryExplainerTooltip from "./QueryExplainerTooltip";
 import { SearchModeSelector } from "./SearchModeSelector";
 import { useSearchAutocomplete } from "./useSearchAutocomplete";

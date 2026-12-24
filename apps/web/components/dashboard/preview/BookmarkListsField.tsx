@@ -30,7 +30,8 @@ import {
 import { useTRPC } from "@karakeep/shared-react/trpc";
 
 import { EditListModal } from "../lists/EditListModal";
-import { ListIcon, ListPathLabel, listPathName } from "../lists/ListIcon";
+import { ListIcon } from "@karakeep/shared-react/components/ListIcon";
+import { ListPathLabel, listPathName } from "../lists/ListPathLabel";
 
 /** Matches on list names only, as an item's value is its id. */
 function filterByName(_value: string, search: string, keywords?: string[]) {

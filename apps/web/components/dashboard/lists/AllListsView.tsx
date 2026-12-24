@@ -33,7 +33,7 @@ import {
 
 import { CollapsibleBookmarkLists } from "./CollapsibleBookmarkLists";
 import { EditListModal } from "./EditListModal";
-import { ListIcon } from "./ListIcon";
+import { ListIcon } from "@karakeep/shared-react/components/ListIcon";
 import { ListOptions } from "./ListOptions";
 import {
   ListCollaboratorsIcons,
