@@ -693,22 +693,6 @@
   "emoji": {
     "choose_icon": "Valitse kuvake",
     "close_picker": "Sulje emojivalitsin",
-    "search_emoji": "Hae emojeita",
-    "clear_search": "Tyhjennä haku",
-    "choose_emoji": "Valitse {{name}}",
-    "no_emoji": "Emojeita ei löytynyt",
-    "try_different": "Kokeile toista hakua",
-    "results": "{{count}} tulosta",
-    "category_people": "Hymiöt ja ihmiset",
-    "category_nature": "Eläimet ja luonto",
-    "category_foods": "Ruoka ja juoma",
-    "category_activity": "Aktiviteetit",
-    "category_places": "Matkailu ja paikat",
-    "category_objects": "Esineet",
-    "category_symbols": "Symbolit",
-    "category_flags": "Liput",
-    "results_one": "{{count}} tulos",
-    "results_other": "{{count}} tulosta",
     "choose_emoji_for": "Listan kuvake: {{icon}}. Valitse emoji"
   },
   "profile": {

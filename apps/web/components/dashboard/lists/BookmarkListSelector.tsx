@@ -19,7 +19,8 @@ import { Check, ChevronsUpDown, X } from "lucide-react";
 
 import { useBookmarkLists } from "@karakeep/shared-react/hooks/lists";
 import { ZBookmarkList } from "@karakeep/shared/types/lists";
-import { listNameFromPath } from "@karakeep/shared/utils/listUtils";
+
+import { ListPathLabel, listPathName } from "./ListPathLabel";
 
 interface DataProps {
   isPending: boolean;
@@ -102,12 +103,11 @@ function ListSelectorComponent({
             <CommandGroup className="max-h-60 overflow-y-auto">
               {allPaths?.map((path) => {
                 const l = path[path.length - 1];
-                const name = listNameFromPath(path);
                 return (
                   <CommandItem
                     key={l.id}
                     value={l.id}
-                    keywords={[l.name, l.icon]}
+                    keywords={[l.name]}
                     onSelect={onSelect}
                     className="cursor-pointer"
                   >
@@ -117,7 +117,7 @@ function ListSelectorComponent({
                         isItemSelected(l.id) ? "opacity-100" : "opacity-0",
                       )}
                     />
-                    {name}
+                    <ListPathLabel path={path} />
                   </CommandItem>
                 );
               })}
@@ -146,13 +146,9 @@ function BookmarkListSingleSelector({
 
   const isItemSelected = (id: string) => id === value;
 
-  // Find the selected list's display name
   const selectedListPath = allPaths?.find(
     (path) => path[path.length - 1].id === value,
   );
-  const selectedListName = selectedListPath
-    ? listNameFromPath(selectedListPath)
-    : null;
   return (
     <ListSelectorComponent
       onSelect={onSelect}
@@ -170,7 +166,11 @@ function BookmarkListSingleSelector({
         className={cn("w-full min-w-0 justify-between", className)}
         disabled={disabled}
       >
-        <span className="truncate">{selectedListName || placeholder}</span>
+        {selectedListPath ? (
+          <ListPathLabel path={selectedListPath} />
+        ) : (
+          <span className="truncate">{placeholder}</span>
+        )}
         <ChevronsUpDown className="h-4 w-4 shrink-0 opacity-50" />
       </Button>
     </ListSelectorComponent>
@@ -240,7 +240,6 @@ function BookmarkListMultiSelector({
         {selectedListsPaths && selectedListsPaths.length > 0 ? (
           <>
             {selectedListsPaths.map((path) => {
-              const listName = listNameFromPath(path);
               const listId = path.at(-1)?.id;
               return (
                 <div
@@ -248,7 +247,7 @@ function BookmarkListMultiSelector({
                   className="flex min-h-7 space-x-1 rounded bg-accent px-2 dark:bg-input"
                 >
                   <div className="m-auto flex gap-2">
-                    {listName}
+                    <ListPathLabel path={path} />
                     <button
                       type="button"
                       disabled={disabled}
@@ -259,7 +258,9 @@ function BookmarkListMultiSelector({
                       }}
                     >
                       <X className="h-3 w-3" />
-                      <span className="sr-only">Remove {listName}</span>
+                      <span className="sr-only">
+                        Remove {listPathName(path)}
+                      </span>
                     </button>
                   </div>
                 </div>

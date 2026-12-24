@@ -2,7 +2,7 @@ import { useRef } from "react";
 import type { TextInputInstance } from "react-native";
 import { Pressable, View } from "react-native";
 import { ListParentField } from "@/components/lists/list-parent-field";
-import { EmojiPicker } from "@/components/ui/emoji-picker";
+import { ListIconPicker } from "@/components/lists/ListIconPicker";
 import { GroupedSection, RowSeparator } from "@/components/ui/GroupedList";
 import { Input } from "@/components/ui/Input";
 import { Text } from "@/components/ui/Text";
@@ -75,7 +75,7 @@ export function ListFormFields({
     <>
       <GroupedSection>
         <View className="flex-row items-center">
-          <EmojiPicker value={icon} onChange={onIconChange} />
+          <ListIconPicker value={icon} onChange={onIconChange} />
           <Input
             className="flex-1"
             accessibilityLabel={t("lists.name_field")}

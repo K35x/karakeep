@@ -684,21 +684,6 @@
   "emoji": {
     "choose_icon": "アイコンを選択",
     "close_picker": "絵文字ピッカーを閉じる",
-    "search_emoji": "絵文字を検索",
-    "clear_search": "検索をクリア",
-    "choose_emoji": "{{name}} を選択",
-    "no_emoji": "絵文字が見つかりません",
-    "try_different": "別の語句で検索してください",
-    "results": "{{count}} 件の結果",
-    "category_people": "スマイリーと人",
-    "category_nature": "動物と自然",
-    "category_foods": "食べ物と飲み物",
-    "category_activity": "アクティビティ",
-    "category_places": "旅行と場所",
-    "category_objects": "物",
-    "category_symbols": "記号",
-    "category_flags": "旗",
-    "results_other": "{{count}} 件の結果",
     "choose_emoji_for": "リストのアイコン: {{icon}}。絵文字を選択"
   },
   "profile": {

@@ -9,6 +9,7 @@ import {
   useRootNavigationState,
   useSegments,
 } from "expo-router";
+import { ListIcon } from "@/components/lists/ListIcon";
 import Logo from "@/components/Logo";
 import { SidebarToggleButton } from "@/components/navigation/SidebarToggleButton";
 import { TailwindResolver } from "@/components/TailwindResolver";
@@ -23,11 +24,14 @@ import {
   Archive,
   ChevronDown,
   ChevronRight,
+  ClipboardList,
   Highlighter,
   House,
   Plus,
   Search,
+  Star,
   Tag,
+  Users,
 } from "lucide-react-native";
 
 import type { ZBookmarkListTreeNode } from "@karakeep/shared/utils/listUtils";
@@ -185,9 +189,7 @@ function SidebarRow({
             color={active ? colors.foreground : colors.grey}
           />
         ) : (
-          <Text numberOfLines={1} className="min-w-5 text-center text-lg">
-            {emoji}
-          </Text>
+          <ListIcon emoji={emoji ?? ""} size={ICON_SIZE} />
         )}
         <Text
           numberOfLines={1}
@@ -422,14 +424,14 @@ export function DashboardSidebar() {
         </View>
         <SidebarRow
           label={t("lists.all_lists")}
-          emoji="📋"
+          icon={ClipboardList}
           active={activeKey === "(lists)"}
           onPress={() => openEntry("/dashboard/(lists)", true)}
           leading={EMPTY_DISCLOSURE}
         />
         <SidebarRow
           label={t("lists_tab.favourites")}
-          emoji="⭐️"
+          icon={Star}
           active={activeKey === "favourites"}
           onPress={() => openEntry("/dashboard/favourites", false)}
           leading={EMPTY_DISCLOSURE}
@@ -445,7 +447,7 @@ export function DashboardSidebar() {
           <>
             <SidebarRow
               label={t("lists_tab.shared_with_me")}
-              emoji="👥"
+              icon={Users}
               active={false}
               onPress={() => setSharedToggled(!sharedOpen)}
               leading={

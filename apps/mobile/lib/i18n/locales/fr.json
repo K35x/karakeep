@@ -702,24 +702,7 @@
   "emoji": {
     "choose_icon": "Choisir une icône",
     "close_picker": "Fermer le sélecteur d’emojis",
-    "search_emoji": "Rechercher un emoji",
-    "clear_search": "Effacer la recherche",
-    "choose_emoji": "Choisir {{name}}",
-    "no_emoji": "Aucun emoji trouvé",
-    "try_different": "Essayez une autre recherche",
-    "results": "{{count}} résultats",
-    "category_people": "Smileys et personnes",
-    "category_nature": "Animaux et nature",
-    "category_foods": "Nourriture et boissons",
-    "category_activity": "Activités",
-    "category_places": "Voyages et lieux",
-    "category_objects": "Objets",
-    "category_symbols": "Symboles",
-    "category_flags": "Drapeaux",
-    "results_one": "{{count}} résultat",
-    "results_other": "{{count}} résultats",
-    "choose_emoji_for": "Icône de la liste : {{icon}}. Choisir un emoji",
-    "results_many": "{{count}} résultats"
+    "choose_emoji_for": "Icône de la liste : {{icon}}. Choisir un emoji"
   },
   "profile": {
     "open_settings": "Ouvrir les paramètres du profil",

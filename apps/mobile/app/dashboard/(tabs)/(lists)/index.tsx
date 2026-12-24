@@ -3,6 +3,7 @@ import { FlatList, Platform, Pressable, View } from "react-native";
 import * as Haptics from "expo-haptics";
 import { Link, router, Stack, useFocusEffect } from "expo-router";
 import { AppIcon } from "@/components/ui/AppIcon";
+import { ListIcon } from "@/components/lists/ListIcon";
 import { PendingListInvitations } from "@/components/lists/pending-list-invitations";
 import QueryPageState from "@/components/QueryPageState";
 import { ProfileAvatarButton } from "@/components/settings/ProfileAvatarButton";
@@ -40,8 +41,7 @@ const SEPARATOR_INSET = 52;
 
 interface ListLink {
   id: string;
-  logo?: React.ReactNode;
-  emoji?: string;
+  logo: React.ReactNode;
   name: string;
   href?: string;
   level: number;
@@ -68,7 +68,7 @@ function traverseTree(
 ) {
   links.push({
     id: node.item.id,
-    emoji: node.item.icon,
+    logo: <ListIcon emoji={node.item.icon} size={19} />,
     name: node.item.name,
     href: `/dashboard/lists/${node.item.id}`,
     level,
@@ -114,11 +114,7 @@ function ListRow({
       className="min-h-11 flex-row items-center gap-3 py-2.5 pr-4 active:opacity-70"
       style={{ paddingLeft: 16 + item.level * LEVEL_INDENT }}
     >
-      <View className="w-6 items-center">
-        {item.logo ?? (
-          <Text className="text-[19px] leading-6">{item.emoji}</Text>
-        )}
-      </View>
+      <View className="w-6 items-center">{item.logo}</View>
       <View className="min-w-0 flex-1 flex-row items-center gap-1.5">
         <Text className="shrink" numberOfLines={1}>
           {item.name}

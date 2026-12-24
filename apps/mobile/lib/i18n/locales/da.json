@@ -693,22 +693,6 @@
   "emoji": {
     "choose_icon": "Vælg et ikon",
     "close_picker": "Luk emojivælger",
-    "search_emoji": "Søg efter emoji",
-    "clear_search": "Ryd søgning",
-    "choose_emoji": "Vælg {{name}}",
-    "no_emoji": "Ingen emoji fundet",
-    "try_different": "Prøv en anden søgning",
-    "results": "{{count}} resultater",
-    "category_people": "Smileys og personer",
-    "category_nature": "Dyr og natur",
-    "category_foods": "Mad og drikke",
-    "category_activity": "Aktiviteter",
-    "category_places": "Rejser og steder",
-    "category_objects": "Objekter",
-    "category_symbols": "Symboler",
-    "category_flags": "Flag",
-    "results_one": "{{count}} resultat",
-    "results_other": "{{count}} resultater",
     "choose_emoji_for": "Listeikon: {{icon}}. Vælg en emoji"
   },
   "profile": {

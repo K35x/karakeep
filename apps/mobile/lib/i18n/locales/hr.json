@@ -702,24 +702,7 @@
   "emoji": {
     "choose_icon": "Odaberi ikonu",
     "close_picker": "Zatvori birač emojija",
-    "search_emoji": "Pretraži emojije",
-    "clear_search": "Očisti pretragu",
-    "choose_emoji": "Odaberi {{name}}",
-    "no_emoji": "Nema pronađenih emojija",
-    "try_different": "Pokušaj s drugom pretragom",
-    "results": "{{count}} rezultata",
-    "category_people": "Smajlići i ljudi",
-    "category_nature": "Životinje i priroda",
-    "category_foods": "Hrana i piće",
-    "category_activity": "Aktivnosti",
-    "category_places": "Putovanja i mjesta",
-    "category_objects": "Predmeti",
-    "category_symbols": "Simboli",
-    "category_flags": "Zastave",
-    "results_one": "{{count}} rezultat",
-    "results_other": "{{count}} rezultata",
-    "choose_emoji_for": "Ikona popisa: {{icon}}. Odaberi emoji",
-    "results_few": "{{count}} rezultata"
+    "choose_emoji_for": "Ikona popisa: {{icon}}. Odaberi emoji"
   },
   "profile": {
     "open_settings": "Otvori postavke profila",

@@ -711,25 +711,7 @@
   "emoji": {
     "choose_icon": "Выберите значок",
     "close_picker": "Закрыть выбор эмодзи",
-    "search_emoji": "Поиск эмодзи",
-    "clear_search": "Очистить поиск",
-    "choose_emoji": "Выбрать {{name}}",
-    "no_emoji": "Эмодзи не найдены",
-    "try_different": "Попробуйте другой запрос",
-    "results": "Результатов: {{count}}",
-    "category_people": "Смайлы и люди",
-    "category_nature": "Животные и природа",
-    "category_foods": "Еда и напитки",
-    "category_activity": "Занятия",
-    "category_places": "Путешествия и места",
-    "category_objects": "Предметы",
-    "category_symbols": "Символы",
-    "category_flags": "Флаги",
-    "results_one": "{{count}} результат",
-    "results_other": "{{count}} результата",
-    "choose_emoji_for": "Значок списка: {{icon}}. Выбрать эмодзи",
-    "results_few": "{{count}} результата",
-    "results_many": "{{count}} результатов"
+    "choose_emoji_for": "Значок списка: {{icon}}. Выбрать эмодзи"
   },
   "profile": {
     "open_settings": "Открыть настройки профиля",

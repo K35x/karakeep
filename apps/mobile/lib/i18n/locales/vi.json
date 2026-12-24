@@ -684,21 +684,6 @@
   "emoji": {
     "choose_icon": "Chọn biểu tượng",
     "close_picker": "Đóng bộ chọn emoji",
-    "search_emoji": "Tìm emoji",
-    "clear_search": "Xóa tìm kiếm",
-    "choose_emoji": "Chọn {{name}}",
-    "no_emoji": "Không tìm thấy emoji",
-    "try_different": "Hãy thử từ khóa khác",
-    "results": "{{count}} kết quả",
-    "category_people": "Mặt cười & con người",
-    "category_nature": "Động vật & thiên nhiên",
-    "category_foods": "Đồ ăn & thức uống",
-    "category_activity": "Hoạt động",
-    "category_places": "Du lịch & địa điểm",
-    "category_objects": "Đồ vật",
-    "category_symbols": "Biểu tượng",
-    "category_flags": "Cờ",
-    "results_other": "{{count}} kết quả",
     "choose_emoji_for": "Biểu tượng danh sách: {{icon}}. Chọn một emoji"
   },
   "profile": {

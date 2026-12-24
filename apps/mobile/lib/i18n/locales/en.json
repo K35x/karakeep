@@ -699,24 +699,8 @@
   },
   "emoji": {
     "choose_icon": "Choose an icon",
-    "close_picker": "Close emoji picker",
-    "search_emoji": "Search emoji",
-    "clear_search": "Clear search",
-    "choose_emoji": "Choose {{name}}",
-    "no_emoji": "No emoji found",
-    "try_different": "Try a different search",
-    "results": "{{count}} results",
-    "category_people": "Smileys & people",
-    "category_nature": "Animals & nature",
-    "category_foods": "Food & drink",
-    "category_activity": "Activities",
-    "category_places": "Travel & places",
-    "category_objects": "Objects",
-    "category_symbols": "Symbols",
-    "category_flags": "Flags",
-    "results_one": "{{count}} result",
-    "results_other": "{{count}} results",
-    "choose_emoji_for": "List icon: {{icon}}. Choose an emoji"
+    "close_picker": "Close icon picker",
+    "choose_emoji_for": "List icon: {{icon}}. Choose an icon"
   },
   "profile": {
     "open_settings": "Open profile settings",

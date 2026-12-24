@@ -702,24 +702,7 @@
   "emoji": {
     "choose_icon": "Alege o pictogramă",
     "close_picker": "Închide selectorul de emoji",
-    "search_emoji": "Caută emoji",
-    "clear_search": "Șterge căutarea",
-    "choose_emoji": "Alege {{name}}",
-    "no_emoji": "Nu s-au găsit emoji",
-    "try_different": "Încearcă o altă căutare",
-    "results": "{{count}} rezultate",
-    "category_people": "Fețe și oameni",
-    "category_nature": "Animale și natură",
-    "category_foods": "Mâncare și băutură",
-    "category_activity": "Activități",
-    "category_places": "Călătorii și locuri",
-    "category_objects": "Obiecte",
-    "category_symbols": "Simboluri",
-    "category_flags": "Steaguri",
-    "results_one": "{{count}} rezultat",
-    "results_other": "{{count}} de rezultate",
-    "choose_emoji_for": "Pictograma listei: {{icon}}. Alege un emoji",
-    "results_few": "{{count}} rezultate"
+    "choose_emoji_for": "Pictograma listei: {{icon}}. Alege un emoji"
   },
   "profile": {
     "open_settings": "Deschide setările profilului",

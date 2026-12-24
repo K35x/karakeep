@@ -720,26 +720,7 @@
   "emoji": {
     "choose_icon": "Roghnaigh deilbhín",
     "close_picker": "Dún an roghnóir emoji",
-    "search_emoji": "Cuardaigh emoji",
-    "clear_search": "Glan an cuardach",
-    "choose_emoji": "Roghnaigh {{name}}",
-    "no_emoji": "Níor aimsíodh aon emoji",
-    "try_different": "Bain triail as cuardach eile",
-    "results": "{{count}} toradh",
-    "category_people": "Straoiseoga & daoine",
-    "category_nature": "Ainmhithe & nádúr",
-    "category_foods": "Bia & deoch",
-    "category_activity": "Gníomhaíochtaí",
-    "category_places": "Taisteal & áiteanna",
-    "category_objects": "Rudaí",
-    "category_symbols": "Siombailí",
-    "category_flags": "Bratacha",
-    "results_one": "{{count}} toradh",
-    "results_other": "{{count}} toradh",
-    "choose_emoji_for": "Deilbhín liosta: {{icon}}. Roghnaigh emoji",
-    "results_two": "{{count}} thoradh",
-    "results_few": "{{count}} thoradh",
-    "results_many": "{{count}} dtoradh"
+    "choose_emoji_for": "Deilbhín liosta: {{icon}}. Roghnaigh emoji"
   },
   "profile": {
     "open_settings": "Oscail socruithe próifíle",

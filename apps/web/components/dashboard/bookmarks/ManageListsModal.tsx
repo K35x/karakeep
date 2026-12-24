@@ -30,9 +30,9 @@ import {
   useRemoveBookmarkFromList,
 } from "@karakeep/shared-react/hooks/lists";
 import { useTRPC } from "@karakeep/shared-react/trpc";
-import { listNameFromPath } from "@karakeep/shared/utils/listUtils";
 
 import { EditListModal } from "../lists/EditListModal";
+import { ListPathLabel, listPathName } from "../lists/ListPathLabel";
 import { useMoveBookmarkWithUndo } from "./useMoveBookmarkWithUndo";
 
 /** Matches on list names only, as an item's value is its id. */
@@ -182,7 +182,7 @@ export default function ManageListsModal({
             {moveFrom && (
               <DialogDescription>
                 {t("lists.move_from", {
-                  list: `${moveFrom.icon} ${moveFrom.name}`,
+                  list: moveFrom.name,
                 })}
               </DialogDescription>
             )}
@@ -205,13 +205,12 @@ export default function ManageListsModal({
                 <CommandGroup>
                   {editablePaths?.map((path) => {
                     const list = path[path.length - 1];
-                    const name = listNameFromPath(path);
                     const isMember = memberIds.has(list.id);
                     return (
                       <CommandItem
                         key={list.id}
                         value={list.id}
-                        keywords={[name]}
+                        keywords={[listPathName(path)]}
                         aria-checked={moveFrom ? undefined : isMember}
                         disabled={demoMode}
                         className="group cursor-pointer max-sm:min-h-11 [@media(pointer:coarse)]:min-h-11"
@@ -230,7 +229,7 @@ export default function ManageListsModal({
                             )}
                           </span>
                         )}
-                        <span className="min-w-0 truncate">{name}</span>
+                        <ListPathLabel path={path} />
                         {moveFrom &&
                           (isMember ? (
                             <span className="ml-auto shrink-0 rounded-full border px-1.5 text-xs text-muted-foreground">

@@ -46,7 +46,7 @@ export default function ListView() {
     <>
       <Stack.Screen
         options={{
-          headerTitle: list ? `${list.icon} ${list.name}` : "",
+          headerTitle: list?.name ?? "",
           // Long list names overflow the large title otherwise.
           headerLargeTitle: (list?.name.length ?? 0) <= 18,
           headerRight: () => (

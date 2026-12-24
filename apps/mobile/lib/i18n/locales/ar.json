@@ -729,27 +729,7 @@
   "emoji": {
     "choose_icon": "اختر أيقونة",
     "close_picker": "إغلاق منتقي الرموز التعبيرية",
-    "search_emoji": "ابحث عن رمز تعبيري",
-    "clear_search": "مسح البحث",
-    "choose_emoji": "اختيار {{name}}",
-    "no_emoji": "لم يتم العثور على رموز تعبيرية",
-    "try_different": "جرّب بحثاً مختلفاً",
-    "results": "{{count}} نتيجة",
-    "category_people": "الوجوه والأشخاص",
-    "category_nature": "الحيوانات والطبيعة",
-    "category_foods": "الطعام والشراب",
-    "category_activity": "الأنشطة",
-    "category_places": "السفر والأماكن",
-    "category_objects": "الأشياء",
-    "category_symbols": "الرموز",
-    "category_flags": "الأعلام",
-    "results_one": "نتيجة واحدة",
-    "results_other": "{{count}} نتيجة",
-    "choose_emoji_for": "أيقونة القائمة: {{icon}}. اختر إيموجي",
-    "results_zero": "لا توجد نتائج",
-    "results_two": "نتيجتان",
-    "results_few": "{{count}} نتائج",
-    "results_many": "{{count}} نتيجة"
+    "choose_emoji_for": "أيقونة القائمة: {{icon}}. اختر إيموجي"
   },
   "profile": {
     "open_settings": "فتح إعدادات الملف الشخصي",

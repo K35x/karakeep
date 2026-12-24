@@ -16,12 +16,14 @@ import { Check, Loader2, Mail, X } from "lucide-react";
 
 import { useTRPC } from "@karakeep/shared-react/trpc";
 
+import { ListIcon } from "@karakeep/shared-react/components/ListIcon";
+
 interface Invitation {
   id: string;
   role: string;
   list: {
     name: string;
-    icon?: string;
+    icon: string;
     description?: string | null;
     owner?: {
       name?: string;
@@ -80,10 +82,8 @@ function InvitationRow({ invitation }: { invitation: Invitation }) {
     <div className="flex flex-col gap-3 rounded-lg border p-4 sm:flex-row sm:items-center sm:justify-between">
       <div className="min-w-0 flex-1">
         <div className="flex items-center gap-2">
+          <ListIcon emoji={invitation.list.icon} />
           <span className="font-medium">{invitation.list.name}</span>
-          <span className="text-xs text-muted-foreground">
-            {invitation.list.icon}
-          </span>
         </div>
         {invitation.list.description && (
           <div className="mt-1 text-sm text-muted-foreground">

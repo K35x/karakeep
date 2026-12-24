@@ -711,25 +711,7 @@
   "emoji": {
     "choose_icon": "Vyber ikonu",
     "close_picker": "Zavrieť výber emoji",
-    "search_emoji": "Hľadať emoji",
-    "clear_search": "Vymazať hľadanie",
-    "choose_emoji": "Vybrať {{name}}",
-    "no_emoji": "Nenašli sa žiadne emoji",
-    "try_different": "Skús hľadať niečo iné",
-    "results": "{{count}} výsledkov",
-    "category_people": "Smajlíky a ľudia",
-    "category_nature": "Zvieratá a príroda",
-    "category_foods": "Jedlo a nápoje",
-    "category_activity": "Aktivity",
-    "category_places": "Cestovanie a miesta",
-    "category_objects": "Predmety",
-    "category_symbols": "Symboly",
-    "category_flags": "Vlajky",
-    "results_one": "{{count}} výsledok",
-    "results_other": "{{count}} výsledkov",
-    "choose_emoji_for": "Ikona zoznamu: {{icon}}. Vyber emoji",
-    "results_few": "{{count}} výsledky",
-    "results_many": "{{count}} výsledku"
+    "choose_emoji_for": "Ikona zoznamu: {{icon}}. Vyber emoji"
   },
   "profile": {
     "open_settings": "Otvoriť nastavenia profilu",

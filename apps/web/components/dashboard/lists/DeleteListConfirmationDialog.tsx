@@ -29,7 +29,7 @@ export default function DeleteListConfirmationDialog({
   const { mutate: deleteList, isPending } = useDeleteBookmarkList({
     onSuccess: () => {
       toast({
-        description: `List "${list.icon} ${list.name}" ${deleteChildren ? "and all its children are " : "is "} deleted!`,
+        description: `List "${list.name}" ${deleteChildren ? "and all its children are " : "is "} deleted!`,
       });
       setOpen(false);
       if (currentPath.includes(list.id)) {
@@ -53,7 +53,8 @@ export default function DeleteListConfirmationDialog({
         <div className="space-y-3">
           <p className="text-balance">
             {t("lists.delete_list.confirm", {
-              icon: list.icon,
+              // The strings still have a spot for the emoji
+              icon: "",
               name: list.name,
             })}
           </p>

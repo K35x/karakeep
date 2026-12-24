@@ -12,6 +12,7 @@ import { parseSearchQuery } from "@karakeep/shared/searchQueryParser";
 import { ZBookmarkList } from "@karakeep/shared/types/lists";
 
 import QueryExplainerTooltip from "../search/QueryExplainerTooltip";
+import { ListIcon } from "@karakeep/shared-react/components/ListIcon";
 import { ListOptions } from "./ListOptions";
 import {
   ListCollaboratorsIcons,
@@ -61,8 +62,8 @@ export default function ListHeader({
   return (
     <div className="flex items-start justify-between gap-4">
       <div className="flex min-w-0 flex-1 items-start gap-4">
-        <span className="flex size-16 shrink-0 items-center justify-center rounded-2xl bg-muted text-4xl">
-          {list.icon}
+        <span className="flex size-16 shrink-0 items-center justify-center rounded-2xl bg-muted text-muted-foreground">
+          <ListIcon emoji={list.icon} className="size-8" />
         </span>
         <div className="min-w-0 flex-1">
           <h1 className="truncate text-2xl font-semibold leading-tight">
