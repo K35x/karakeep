@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { CARD_META_CLASS } from "@/components/dashboard/bookmarks/icons";
+import { ListIcon } from "@/components/dashboard/lists/ListIcon";
 import KarakeepLogo from "@/components/KarakeepIcon";
 import { ButtonWithTooltip } from "@/components/ui/button";
 import { useTranslation } from "@/lib/i18n/client";
@@ -26,9 +27,7 @@ export default function PublicListHeader({
     <div className="space-y-4 rounded-lg border border-border bg-card p-6 max-sm:p-4">
       <KarakeepLogo height={38} />
       <div className="flex min-w-0 items-start gap-3">
-        <span aria-hidden className="text-3xl leading-tight">
-          {list.icon}
-        </span>
+        <ListIcon emoji={list.icon} className="mt-0.5 size-7" />
         <div className="min-w-0 flex-1">
           <h1 className="break-words text-2xl font-semibold leading-tight text-foreground">
             {list.name}

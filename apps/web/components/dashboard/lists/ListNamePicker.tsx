@@ -20,7 +20,8 @@ import { cn } from "@/lib/utils";
 import { Check, ChevronDown } from "lucide-react";
 
 import { useBookmarkLists } from "@karakeep/shared-react/hooks/lists";
-import { listNameFromPath } from "@karakeep/shared/utils/listUtils";
+
+import { ListPathLabel } from "./ListIcon";
 
 /**
  * Picks several of your lists by name, the way `list:` matches them. The popover
@@ -99,7 +100,7 @@ export function ListNamePicker({
                           : "opacity-0",
                       )}
                     />
-                    <span className="truncate">{listNameFromPath(path)}</span>
+                    <ListPathLabel path={path} />
                   </CommandItem>
                 );
               })}

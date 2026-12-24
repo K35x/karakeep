@@ -28,9 +28,9 @@ import {
   useRemoveBookmarkFromList,
 } from "@karakeep/shared-react/hooks/lists";
 import { useTRPC } from "@karakeep/shared-react/trpc";
-import { listNameFromPath } from "@karakeep/shared/utils/listUtils";
 
 import { EditListModal } from "../lists/EditListModal";
+import { ListIcon, ListPathLabel, listPathName } from "../lists/ListIcon";
 
 /** Matches on list names only, as an item's value is its id. */
 function filterByName(_value: string, search: string, keywords?: string[]) {
@@ -125,7 +125,7 @@ export function BookmarkListsField({ bookmarkId }: { bookmarkId: string }) {
           title={list.name}
           className="relative inline-flex h-8 max-w-full items-center gap-1 rounded-full bg-accent px-3 text-sm text-foreground outline-none hover:bg-accent/70 focus-visible:ring-[3px] focus-visible:ring-ring/50 max-sm:after:absolute max-sm:after:-inset-y-1.5 max-sm:after:inset-x-0 [@media(pointer:coarse)]:after:absolute [@media(pointer:coarse)]:after:-inset-y-1.5 [@media(pointer:coarse)]:after:inset-x-0"
         >
-          <span aria-hidden>{list.icon}</span>
+          <ListIcon emoji={list.icon} />
           <span className="truncate">{list.name}</span>
         </Link>
       ))}
@@ -166,13 +166,12 @@ export function BookmarkListsField({ bookmarkId }: { bookmarkId: string }) {
               <CommandGroup>
                 {editablePaths?.map((path) => {
                   const list = path[path.length - 1];
-                  const name = listNameFromPath(path);
                   const isMember = memberIds.has(list.id);
                   return (
                     <CommandItem
                       key={list.id}
                       value={list.id}
-                      keywords={[name]}
+                      keywords={[listPathName(path)]}
                       aria-checked={isMember}
                       className="cursor-pointer max-sm:min-h-11 [@media(pointer:coarse)]:min-h-11"
                       onSelect={() => toggle(list)}
@@ -188,7 +187,7 @@ export function BookmarkListsField({ bookmarkId }: { bookmarkId: string }) {
                           <Check className="!size-3 text-primary-foreground" />
                         )}
                       </span>
-                      <span className="min-w-0 truncate">{name}</span>
+                      <ListPathLabel path={path} />
                     </CommandItem>
                   );
                 })}

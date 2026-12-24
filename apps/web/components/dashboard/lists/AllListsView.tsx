@@ -33,6 +33,7 @@ import {
 
 import { CollapsibleBookmarkLists } from "./CollapsibleBookmarkLists";
 import { EditListModal } from "./EditListModal";
+import { ListIcon } from "./ListIcon";
 import { ListOptions } from "./ListOptions";
 import {
   ListCollaboratorsIcons,
@@ -272,7 +273,7 @@ export default function AllListsView({
             render={({ node, level, open, numBookmarks }) => (
               <ListItem
                 name={node.item.name}
-                icon={node.item.icon}
+                icon={<ListIcon emoji={node.item.icon} />}
                 itemCount={numBookmarks}
                 list={node.item}
                 path={`/dashboard/lists/${node.item.id}`}
@@ -294,7 +295,7 @@ export default function AllListsView({
             render={({ node, open, numBookmarks }) => (
               <ListItem
                 name={node.item.name}
-                icon={node.item.icon}
+                icon={<ListIcon emoji={node.item.icon} />}
                 itemCount={numBookmarks}
                 list={node.item}
                 path={`/dashboard/lists/${node.item.id}`}

@@ -16,8 +16,6 @@ interface Move {
   wasInTarget: boolean;
 }
 
-const displayName = (list: ZBookmarkList) => `${list.icon} ${list.name}`;
-
 /**
  * Moves a bookmark from one list to another and offers to undo it from the
  * toast. Like archiving, the move takes the card off the list it's shown in,
@@ -40,9 +38,7 @@ export function useMoveBookmarkWithUndo() {
       }
     },
     onSuccess: (_res, { from }) => {
-      toast.success(
-        t("toasts.bookmarks.moved_back", { list: displayName(from) }),
-      );
+      toast.success(t("toasts.bookmarks.moved_back", { list: from.name }));
     },
     onError,
   });
@@ -57,7 +53,7 @@ export function useMoveBookmarkWithUndo() {
     },
     onSuccess: (_res, req) => {
       toast.success(
-        t("toasts.bookmarks.moved_to_list", { list: displayName(req.to) }),
+        t("toasts.bookmarks.moved_to_list", { list: req.to.name }),
         { action: { label: t("actions.undo"), onClick: () => undo(req) } },
       );
     },

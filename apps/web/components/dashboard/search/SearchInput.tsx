@@ -27,7 +27,7 @@ import { useDoBookmarkSearch } from "@/lib/hooks/bookmark-search";
 import { useTranslation } from "@/lib/i18n/client";
 import { cn } from "@/lib/utils";
 import { skipToken, useQuery, useQueryClient } from "@tanstack/react-query";
-import { Hash, Rss, Search, X } from "lucide-react";
+import { Archive, Folder, Hash, Rss, Search, Star, X } from "lucide-react";
 
 import { useSearchHistory } from "@karakeep/shared-react/hooks/search-history";
 import { useTRPC } from "@karakeep/shared-react/trpc";
@@ -35,6 +35,7 @@ import { parseSearchQuery } from "@karakeep/shared/searchQueryParser";
 import type { ZBookmarkSearchScope } from "@karakeep/shared/types/bookmarks";
 
 import { EditListModal } from "../lists/EditListModal";
+import { ListIcon } from "../lists/ListIcon";
 import QueryExplainerTooltip from "./QueryExplainerTooltip";
 import { SearchModeSelector } from "./SearchModeSelector";
 import { useSearchAutocomplete } from "./useSearchAutocomplete";
@@ -76,11 +77,15 @@ function useSearchScopeDetails(
   // the query language can represent this collection unambiguously.
   switch (scope?.type) {
     case "favourites":
-      return { name: t("lists.favourites"), icon: "⭐️", qualifier: "is:fav" };
+      return {
+        name: t("lists.favourites"),
+        icon: <Star className="size-3.5 shrink-0" />,
+        qualifier: "is:fav",
+      };
     case "archive":
       return {
         name: t("common.archive"),
-        icon: "🗄️",
+        icon: <Archive className="size-3.5 shrink-0" />,
         qualifier: "is:archived",
       };
     case "feed": {
@@ -119,7 +124,14 @@ function useSearchScopeDetails(
         );
       return {
         name: list?.name ?? "…",
-        icon: list?.icon ?? "📁",
+        icon: list ? (
+          <ListIcon
+            emoji={list.icon}
+            className="size-3.5 text-foreground dark:text-foreground"
+          />
+        ) : (
+          <Folder className="size-3.5 shrink-0" />
+        ),
         shared: list?.hasCollaborators,
         qualifier:
           unique && !list.name.includes('"')

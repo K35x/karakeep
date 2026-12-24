@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ActionButton } from "@/components/ui/action-button";
@@ -34,11 +33,6 @@ import {
 } from "@/components/ui/form";
 import { Input } from "@/components/ui/input";
 import {
-  Popover,
-  PopoverContent,
-  PopoverTrigger,
-} from "@/components/ui/popover";
-import {
   Select,
   SelectContent,
   SelectItem,
@@ -67,25 +61,10 @@ import {
 
 import QueryExplainerTooltip from "../search/QueryExplainerTooltip";
 import { BookmarkListSelector } from "./BookmarkListSelector";
+import { ListIconPicker } from "./ListIconPicker";
 import { SmartListPreview } from "./SmartListPreview";
 import { isQueryRepresentableInBuilder } from "./smartListBuilderQuery";
 import { SmartListQueryBuilder } from "./SmartListQueryBuilder";
-
-// The emoji dataset is large, only load it when the picker is opened.
-const EmojiPicker = dynamic(
-  async () => {
-    const [{ default: data }, { default: Picker }] = await Promise.all([
-      import("@emoji-mart/data"),
-      import("@emoji-mart/react"),
-    ]);
-    return function EmojiPicker(props: {
-      onEmojiSelect: (e: { native: string }) => void;
-    }) {
-      return <Picker data={data} {...props} />;
-    };
-  },
-  { ssr: false },
-);
 
 export function EditListModal({
   open: userOpen,
@@ -270,23 +249,10 @@ export function EditListModal({
                     return (
                       <FormItem>
                         <FormLabel>{t("lists.icon_label")}</FormLabel>
-                        <Popover>
-                          <FormControl>
-                            <PopoverTrigger
-                              aria-label={t("lists.choose_icon")}
-                              className="flex size-10 items-center justify-center rounded-md border border-input text-xl max-sm:size-11"
-                            >
-                              {field.value}
-                            </PopoverTrigger>
-                          </FormControl>
-                          <PopoverContent className="w-auto">
-                            <EmojiPicker
-                              onEmojiSelect={(e: { native: string }) =>
-                                field.onChange(e.native)
-                              }
-                            />
-                          </PopoverContent>
-                        </Popover>
+                        <ListIconPicker
+                          value={field.value}
+                          onChange={field.onChange}
+                        />
                         <FormMessage />
                       </FormItem>
                     );

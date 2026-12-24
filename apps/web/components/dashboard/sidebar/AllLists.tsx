@@ -13,7 +13,7 @@ import { toast } from "@/components/ui/sonner";
 import { BOOKMARK_DRAG_MIME } from "@/lib/bookmark-drag";
 import { useTranslation } from "@/lib/i18n/client";
 import { cn } from "@/lib/utils";
-import { MoreHorizontal, Plus } from "lucide-react";
+import { ClipboardList, MoreHorizontal, Plus, Star, Users } from "lucide-react";
 
 import type { ZBookmarkList } from "@karakeep/shared/types/lists";
 import {
@@ -25,6 +25,7 @@ import { ZBookmarkListTreeNode } from "@karakeep/shared/utils/listUtils";
 
 import { CollapsibleBookmarkLists } from "../lists/CollapsibleBookmarkLists";
 import { EditListModal } from "../lists/EditListModal";
+import { ListIcon } from "../lists/ListIcon";
 import { ListOptions } from "../lists/ListOptions";
 import { InvitationNotificationBadge } from "./InvitationNotificationBadge";
 
@@ -122,11 +123,7 @@ function DroppableListSidebarItem({
           <span className="size-4" />
         )
       }
-      logo={
-        <span className="flex">
-          <span className="text-lg"> {node.item.icon}</span>
-        </span>
-      }
+      logo={<ListIcon emoji={node.item.icon} className="size-[18px]" />}
       name={node.item.name}
       path={`/dashboard/lists/${node.item.id}`}
       className="group"
@@ -166,7 +163,7 @@ function DroppableListSidebarItem({
           </Button>
         </ListOptions>
       }
-      linkClassName="py-0.5 px-1"
+      linkClassName="py-1.5 px-1"
       style={{ marginLeft: `${level * 1}rem` }}
       dropHighlight={canDrop && dropHighlight}
       onDragOver={canDrop ? onDragOver : undefined}
@@ -238,18 +235,18 @@ export default function AllLists({
       </li>
       <SidebarItem
         collapseButton={<span className="size-4" />}
-        logo={<span className="text-lg">📋</span>}
+        logo={<ClipboardList className="size-[18px] shrink-0" />}
         name={t("lists.all_lists")}
         path={`/dashboard/lists`}
-        linkClassName="py-0.5 px-1"
+        linkClassName="py-1.5 px-1"
         right={<InvitationNotificationBadge />}
       />
       <SidebarItem
         collapseButton={<span className="size-4" />}
-        logo={<span className="text-lg">⭐️</span>}
+        logo={<Star className="size-[18px] shrink-0" />}
         name={t("lists.favourites")}
         path={`/dashboard/favourites`}
-        linkClassName="py-0.5 px-1"
+        linkClassName="py-1.5 px-1"
       />
 
       {/* Owned Lists */}
@@ -283,10 +280,10 @@ export default function AllLists({
                 )}
               />
             }
-            logo={<span className="text-lg">👥</span>}
+            logo={<Users className="size-[18px] shrink-0" />}
             name={t("lists.shared_lists")}
             path="#"
-            linkClassName="py-0.5 px-1"
+            linkClassName="py-1.5 px-1"
           />
           <CollapsibleContent>
             <CollapsibleBookmarkLists
