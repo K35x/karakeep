@@ -165,6 +165,7 @@ const allEnv = z.object({
   CRAWLER_VIDEO_DOWNLOAD_ON_DEMAND: optionalStringBool(),
   CRAWLER_ENABLE_ADBLOCKER: stringBool("true"),
   CRAWLER_ENABLE_AUTOCONSENT: stringBool("true"),
+  CRAWLER_ENABLE_EARLY_METADATA: stringBool("true"),
   CRAWLER_YTDLP_ARGS: z
     .string()
     .prefault("")
@@ -557,6 +558,7 @@ const serverConfigSchema = allEnv.transform((val, ctx) => {
         val.CRAWLER_VIDEO_DOWNLOAD_ON_DEMAND ?? val.CRAWLER_VIDEO_DOWNLOAD,
       enableAdblocker: val.CRAWLER_ENABLE_ADBLOCKER,
       enableAutoconsent: val.CRAWLER_ENABLE_AUTOCONSENT,
+      enableEarlyMetadata: val.CRAWLER_ENABLE_EARLY_METADATA,
       ytDlpArguments: val.CRAWLER_YTDLP_ARGS,
       monolithTimeoutSec: val.CRAWLER_MONOLITH_TIMEOUT_SEC,
       monolithArguments: val.CRAWLER_MONOLITH_ARGS,

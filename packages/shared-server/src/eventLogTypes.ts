@@ -12,6 +12,7 @@ type EventLogInternal =
         | "blocked_status"
         | "challenge_page"
         | "reused_stored"
+        | "disabled"
         | "failed";
       // Whether the rendered page was considered blocked (retryable status
       // code or a detected challenge page), flipping metadata precedence to

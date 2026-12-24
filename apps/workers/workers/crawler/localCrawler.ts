@@ -282,14 +282,17 @@ const getContentTypeAndMetadata = traced(
       return { contentType, metadata: Promise.resolve(null) };
     }
 
-    // A previous run already extracted and stored this page's metadata; the
-    // probe was only needed for the content-type routing decision.
+    // A previous run already extracted and stored this page's metadata, or
+    // early metadata is disabled; the probe was only needed for the
+    // content-type routing decision.
     if (opts?.skipMetadataExtraction) {
       log.info(
-        `Skipping metadata extraction from the content-type probe for the url ${truncateUrl(url)} as it was already fetched by a previous run`,
+        `Skipping metadata extraction from the content-type probe for the url ${truncateUrl(url)} as it was already fetched by a previous run or is disabled`,
       );
       addLogFields<"crawlerWorker.run">({
-        "crawler.probe.metadata": "reused_stored",
+        "crawler.probe.metadata": serverConfig.crawler.enableEarlyMetadata
+          ? "reused_stored"
+          : "disabled",
       });
       return { contentType, metadata: Promise.resolve(null) };
     }
