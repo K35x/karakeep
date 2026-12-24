@@ -684,21 +684,6 @@
   "emoji": {
     "choose_icon": "選擇圖示",
     "close_picker": "關閉表情符號選擇器",
-    "search_emoji": "搜尋表情符號",
-    "clear_search": "清除搜尋",
-    "choose_emoji": "選擇 {{name}}",
-    "no_emoji": "找不到表情符號",
-    "try_different": "試試其他搜尋",
-    "results": "{{count}} 個結果",
-    "category_people": "笑臉與人物",
-    "category_nature": "動物與自然",
-    "category_foods": "食物與飲料",
-    "category_activity": "活動",
-    "category_places": "旅遊與地點",
-    "category_objects": "物品",
-    "category_symbols": "符號",
-    "category_flags": "旗幟",
-    "results_other": "{{count}} 個結果",
     "choose_emoji_for": "清單圖示：{{icon}}。選擇表情符號"
   },
   "profile": {

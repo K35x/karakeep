@@ -711,25 +711,7 @@
   "emoji": {
     "choose_icon": "Виберіть значок",
     "close_picker": "Закрити вибір емодзі",
-    "search_emoji": "Пошук емодзі",
-    "clear_search": "Очистити пошук",
-    "choose_emoji": "Вибрати {{name}}",
-    "no_emoji": "Емодзі не знайдено",
-    "try_different": "Спробуйте інший запит",
-    "results": "Результатів: {{count}}",
-    "category_people": "Смайлики й люди",
-    "category_nature": "Тварини й природа",
-    "category_foods": "Їжа й напої",
-    "category_activity": "Заняття",
-    "category_places": "Подорожі й місця",
-    "category_objects": "Предмети",
-    "category_symbols": "Символи",
-    "category_flags": "Прапори",
-    "results_one": "{{count}} результат",
-    "results_other": "{{count}} результату",
-    "choose_emoji_for": "Значок списку: {{icon}}. Виберіть емодзі",
-    "results_few": "{{count}} результати",
-    "results_many": "{{count}} результатів"
+    "choose_emoji_for": "Значок списку: {{icon}}. Виберіть емодзі"
   },
   "profile": {
     "open_settings": "Відкрити налаштування профілю",

@@ -693,22 +693,6 @@
   "emoji": {
     "choose_icon": "Válassz ikont",
     "close_picker": "Emojiválasztó bezárása",
-    "search_emoji": "Emoji keresése",
-    "clear_search": "Keresés törlése",
-    "choose_emoji": "{{name}} kiválasztása",
-    "no_emoji": "Nincs találat",
-    "try_different": "Próbálj más keresést",
-    "results": "{{count}} találat",
-    "category_people": "Hangulatjelek és emberek",
-    "category_nature": "Állatok és természet",
-    "category_foods": "Étel és ital",
-    "category_activity": "Tevékenységek",
-    "category_places": "Utazás és helyek",
-    "category_objects": "Tárgyak",
-    "category_symbols": "Szimbólumok",
-    "category_flags": "Zászlók",
-    "results_one": "{{count}} találat",
-    "results_other": "{{count}} találat",
     "choose_emoji_for": "Lista ikonja: {{icon}}. Emoji választása"
   },
   "profile": {

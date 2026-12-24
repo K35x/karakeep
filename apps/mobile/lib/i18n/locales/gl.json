@@ -693,22 +693,6 @@
   "emoji": {
     "choose_icon": "Escolle unha icona",
     "close_picker": "Pechar selector de emojis",
-    "search_emoji": "Buscar emoji",
-    "clear_search": "Borrar busca",
-    "choose_emoji": "Escoller {{name}}",
-    "no_emoji": "Non se atoparon emojis",
-    "try_different": "Proba cunha busca diferente",
-    "results": "{{count}} resultados",
-    "category_people": "Emoticonas e persoas",
-    "category_nature": "Animais e natureza",
-    "category_foods": "Comida e bebida",
-    "category_activity": "Actividades",
-    "category_places": "Viaxes e lugares",
-    "category_objects": "Obxectos",
-    "category_symbols": "Símbolos",
-    "category_flags": "Bandeiras",
-    "results_one": "{{count}} resultado",
-    "results_other": "{{count}} resultados",
     "choose_emoji_for": "Icona da lista: {{icon}}. Escolle un emoji"
   },
   "profile": {

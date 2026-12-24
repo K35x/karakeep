@@ -693,22 +693,6 @@
   "emoji": {
     "choose_icon": "Bir simge seç",
     "close_picker": "Emoji seçiciyi kapat",
-    "search_emoji": "Emoji ara",
-    "clear_search": "Aramayı temizle",
-    "choose_emoji": "Seç: {{name}}",
-    "no_emoji": "Emoji bulunamadı",
-    "try_different": "Farklı bir arama dene",
-    "results": "{{count}} sonuç",
-    "category_people": "İfadeler ve insanlar",
-    "category_nature": "Hayvanlar ve doğa",
-    "category_foods": "Yiyecek ve içecek",
-    "category_activity": "Etkinlikler",
-    "category_places": "Seyahat ve yerler",
-    "category_objects": "Nesneler",
-    "category_symbols": "Semboller",
-    "category_flags": "Bayraklar",
-    "results_one": "{{count}} sonuç",
-    "results_other": "{{count}} sonuç",
     "choose_emoji_for": "Liste simgesi: {{icon}}. Emoji seç"
   },
   "profile": {

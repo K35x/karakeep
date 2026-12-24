@@ -1,4 +1,5 @@
 import { ActivityIndicator, Pressable, View } from "react-native";
+import { ListIcon } from "@/components/lists/ListIcon";
 import { SelectionIndicator } from "@/components/ui/AppIcon";
 import { RowSeparator } from "@/components/ui/GroupedList";
 import { Text } from "@/components/ui/Text";
@@ -12,6 +13,8 @@ import type { ZBookmarkList } from "@karakeep/shared/types/lists";
 export interface ListPickerOption {
   id: string;
   label: string;
+  /** The list's emoji. */
+  icon?: string;
   /** Where a nested list lives. */
   detail?: string;
   state?: "selected" | "loading";
@@ -22,7 +25,8 @@ export function listPathToPickerOption(
 ): ListPickerOption {
   return {
     id: path[path.length - 1].id,
-    label: `${path[path.length - 1].icon} ${path[path.length - 1].name}`,
+    icon: path[path.length - 1].icon,
+    label: path[path.length - 1].name,
     detail:
       path.length > 1
         ? path
@@ -89,6 +93,7 @@ export function ListPicker({
               onPress={() => onSelect(option.id)}
               className="min-h-12 flex-row items-center justify-between gap-3 px-4 py-3 active:opacity-70"
             >
+              {option.icon && <ListIcon emoji={option.icon} size={20} />}
               <View className="min-w-0 flex-1">
                 <Text numberOfLines={1}>{option.label}</Text>
                 {option.detail ? (

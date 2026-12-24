@@ -693,22 +693,6 @@
   "emoji": {
     "choose_icon": "Kies een pictogram",
     "close_picker": "Emojikiezer sluiten",
-    "search_emoji": "Emoji zoeken",
-    "clear_search": "Zoekopdracht wissen",
-    "choose_emoji": "{{name}} kiezen",
-    "no_emoji": "Geen emoji gevonden",
-    "try_different": "Probeer een andere zoekopdracht",
-    "results": "{{count}} resultaten",
-    "category_people": "Smileys en mensen",
-    "category_nature": "Dieren en natuur",
-    "category_foods": "Eten en drinken",
-    "category_activity": "Activiteiten",
-    "category_places": "Reizen en plaatsen",
-    "category_objects": "Voorwerpen",
-    "category_symbols": "Symbolen",
-    "category_flags": "Vlaggen",
-    "results_one": "{{count}} resultaat",
-    "results_other": "{{count}} resultaten",
     "choose_emoji_for": "Lijstpictogram: {{icon}}. Kies een emoji"
   },
   "profile": {

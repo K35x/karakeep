@@ -693,22 +693,6 @@
   "emoji": {
     "choose_icon": "Symbol auswählen",
     "close_picker": "Emoji-Auswahl schließen",
-    "search_emoji": "Emoji suchen",
-    "clear_search": "Suche löschen",
-    "choose_emoji": "{{name}} auswählen",
-    "no_emoji": "Keine Emojis gefunden",
-    "try_different": "Versuche eine andere Suche",
-    "results": "{{count}} Ergebnisse",
-    "category_people": "Smileys & Personen",
-    "category_nature": "Tiere & Natur",
-    "category_foods": "Essen & Trinken",
-    "category_activity": "Aktivitäten",
-    "category_places": "Reisen & Orte",
-    "category_objects": "Objekte",
-    "category_symbols": "Symbole",
-    "category_flags": "Flaggen",
-    "results_one": "{{count}} Ergebnis",
-    "results_other": "{{count}} Ergebnisse",
     "choose_emoji_for": "Listensymbol: {{icon}}. Emoji auswählen"
   },
   "profile": {

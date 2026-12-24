@@ -693,22 +693,6 @@
   "emoji": {
     "choose_icon": "Επιλέξτε εικονίδιο",
     "close_picker": "Κλείσιμο επιλογέα emoji",
-    "search_emoji": "Αναζήτηση emoji",
-    "clear_search": "Εκκαθάριση αναζήτησης",
-    "choose_emoji": "Επιλογή {{name}}",
-    "no_emoji": "Δεν βρέθηκαν emoji",
-    "try_different": "Δοκιμάστε διαφορετική αναζήτηση",
-    "results": "{{count}} αποτελέσματα",
-    "category_people": "Φατσούλες και άνθρωποι",
-    "category_nature": "Ζώα και φύση",
-    "category_foods": "Φαγητό και ποτό",
-    "category_activity": "Δραστηριότητες",
-    "category_places": "Ταξίδια και μέρη",
-    "category_objects": "Αντικείμενα",
-    "category_symbols": "Σύμβολα",
-    "category_flags": "Σημαίες",
-    "results_one": "{{count}} αποτέλεσμα",
-    "results_other": "{{count}} αποτελέσματα",
     "choose_emoji_for": "Εικονίδιο λίστας: {{icon}}. Επιλογή emoji"
   },
   "profile": {
