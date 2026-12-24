@@ -274,7 +274,7 @@ const ICONS: Record<ListIconName, LucideIcon> = {
 // Written out in full, as Tailwind only generates the classes it finds in the source
 const COLOR_CLASSES: Record<ListIconColor, string> = {
   red: "text-red-700 dark:text-red-400",
-  orange: "text-orange-700 dark:text-orange-400",
+  orange: "text-orange-600 dark:text-orange-400",
   amber: "text-amber-700 dark:text-amber-400",
   green: "text-green-700 dark:text-green-400",
   teal: "text-teal-700 dark:text-teal-400",

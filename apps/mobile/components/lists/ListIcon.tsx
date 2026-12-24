@@ -274,7 +274,7 @@ const ICONS: Record<ListIconName, LucideIcon> = {
 // The same Tailwind colors as on the web
 const ICON_COLORS: Record<ListIconColor, { light: string; dark: string }> = {
   red: { light: "#b91c1c", dark: "#f87171" },
-  orange: { light: "#c2410c", dark: "#fb923c" },
+  orange: { light: "#ea580c", dark: "#fb923c" },
   amber: { light: "#b45309", dark: "#fbbf24" },
   green: { light: "#15803d", dark: "#4ade80" },
   teal: { light: "#0f766e", dark: "#2dd4bf" },
