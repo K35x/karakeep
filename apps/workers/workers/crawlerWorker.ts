@@ -361,7 +361,9 @@ async function runCrawler(
     precrawledArchiveAssetId
       ? { contentType: ASSET_TYPES.TEXT_HTML, metadata: Promise.resolve(null) }
       : await crawler.getContentTypeAndMetadata(ctx, {
-          skipMetadataExtraction: reuseStoredProbeMetadata,
+          skipMetadataExtraction:
+            reuseStoredProbeMetadata ||
+            !serverConfig.crawler.enableEarlyMetadata,
         });
   job.abortSignal.throwIfAborted();
 
